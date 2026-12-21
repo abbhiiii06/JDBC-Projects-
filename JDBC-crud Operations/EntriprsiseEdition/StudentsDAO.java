@@ -1,9 +1,11 @@
-
-private String url;
+import java.util.*;
+import java.util.sql.*;
+public  class StudentsDAO{
+    private String url;
     private String username;
     private String password;
 
-    public Methods(String url, String username, String password) {
+    public StudentsDAO(String url, String username, String password) {
         this.url = url;
         this.username = username;
         this.password = password;
